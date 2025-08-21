@@ -1,0 +1,8 @@
+# Local Compiled python cachde
+__pycache__/
+
+# Local virtual environment 
+.venv/
+
+# Local wandb logging 
+wandb/

@@ -1,0 +1,16 @@
+program: bonus.py  
+method: grid       # Can also use 'random' or 'bayes'
+metric:
+  name: avg_return
+  goal: maximize
+parameters:
+  algorithm:
+    values: ["sarsa", "qlearning"]
+  alpha:
+    values: [1, 0.1, 0.01, 0.001]
+  epsilon:          # For SARSA
+    values: [1, 0.1, 0.01, 0.001]
+  tau:             # For Q-Learning
+    values: [1, 0.1, 0.01, 0.001]
+  reward_shaping:
+    values: [True, False]

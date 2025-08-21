@@ -1,0 +1,5 @@
+gymnasium
+minigrid
+numpy
+wandb
+PyYAML
